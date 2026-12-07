@@ -1,0 +1,6 @@
+{
+  "name": "Ninjutsu OL — Demon Fox",
+  "description": "Classic shinobi card RPG recreation inspired by Demon Fox, Ninjutsu OL, and Naruto Hayate with interactive formation, training, scrolls, ninja souls, clan, and summon beast systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
